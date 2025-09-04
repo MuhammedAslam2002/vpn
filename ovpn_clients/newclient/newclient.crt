@@ -1,0 +1,84 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            b8:61:1d:a6:b4:e3:ff:91:dd:82:d7:9f:18:62:5b:bc
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN=ubuntu
+        Validity
+            Not Before: Sep  4 04:26:48 2025 GMT
+            Not After : Dec  8 04:26:48 2027 GMT
+        Subject: CN=newclient
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:e5:91:92:d7:f0:93:94:f6:e7:44:dd:f3:d5:16:
+                    3b:1a:8f:1f:d1:7c:ee:b5:2f:ab:6e:ca:de:c9:b4:
+                    04:11:a4:71:71:cc:23:49:7b:a2:d2:2c:60:4f:ef:
+                    30:d3:06:a7:ee:5a:1f:e6:88:b3:6f:1d:aa:bd:12:
+                    40:3e:91:95:c4:1b:7a:83:2a:27:3f:b6:5f:ce:65:
+                    f4:99:19:15:19:39:08:e6:8f:89:ed:9d:6c:19:03:
+                    d4:4d:61:a0:a6:66:58:17:db:9d:76:f8:96:fa:50:
+                    1b:b0:a1:d8:ae:9d:f4:d2:5f:67:94:3a:aa:00:28:
+                    8b:24:e6:dd:53:e1:50:72:54:e5:b6:16:6c:61:de:
+                    07:74:2a:57:0c:ad:ac:dd:44:c4:c8:d8:62:d1:39:
+                    5b:25:8e:3d:db:47:a2:aa:f6:aa:7e:34:3b:0f:30:
+                    00:67:df:90:73:5e:78:53:07:e4:f6:75:1c:76:eb:
+                    8d:16:c5:1e:bb:bc:f1:d5:81:d4:5e:1c:b6:33:05:
+                    85:7a:55:1d:ab:ac:5e:73:0f:81:9f:da:5a:6e:64:
+                    f4:4e:5d:17:cf:01:6e:2d:32:c5:f4:06:c9:64:9a:
+                    dd:71:6b:96:15:56:b4:67:a4:40:9f:bd:41:67:f1:
+                    2a:61:61:88:99:ff:ca:69:8f:83:1d:e9:cf:ba:3b:
+                    f6:91
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                29:60:81:1E:91:A9:E0:54:5C:B7:A0:6E:BE:15:38:AD:11:BE:C9:46
+            X509v3 Authority Key Identifier: 
+                keyid:89:88:94:41:1A:A9:CE:F1:E1:A5:5E:E1:25:DB:88:68:62:42:27:9F
+                DirName:/CN=ubuntu
+                serial:73:31:3D:8F:DA:09:48:7B:F3:B1:ED:EB:1C:89:5F:73:26:4D:36:49
+            X509v3 Extended Key Usage: 
+                TLS Web Client Authentication
+            X509v3 Key Usage: 
+                Digital Signature
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        c0:3b:cf:03:8d:a0:3d:f8:65:ca:9a:89:14:27:0f:bc:69:6b:
+        be:69:1c:83:6a:1c:cb:01:4c:cb:69:59:72:43:d2:ec:c1:c0:
+        43:00:a2:78:0e:b9:75:76:fd:d6:49:b2:17:13:2e:21:03:80:
+        5a:10:d5:03:96:9f:c8:fc:93:64:27:7c:3b:6d:e5:63:30:3a:
+        79:2a:e3:f1:b0:b7:1c:30:7a:b9:67:44:31:bf:a6:e8:77:c2:
+        65:a8:53:e9:a5:3f:1c:c5:ed:82:9c:5c:09:ee:30:73:eb:f3:
+        cb:e9:f0:29:a6:af:d1:91:c2:53:ea:5b:6a:ec:76:02:b2:ea:
+        03:d6:2f:c7:68:36:a5:5a:16:8a:07:65:f3:2f:96:94:e5:d6:
+        b4:fc:06:7e:ed:9e:40:0a:64:6f:a6:50:aa:76:3f:97:52:aa:
+        35:b2:9e:d7:c2:b8:49:8b:49:bc:19:8b:e7:b5:81:da:50:0d:
+        3f:75:79:fa:62:66:67:89:a2:2e:20:a8:db:e6:6d:2a:ab:d7:
+        a0:71:1b:b2:31:48:ce:d3:98:06:12:8a:fc:52:d3:82:d4:eb:
+        df:c6:a1:13:d7:be:df:4c:2c:25:54:b9:e1:e2:00:b4:50:f7:
+        91:aa:24:28:71:64:84:e1:77:96:65:e4:3b:35:f7:3a:40:8b:
+        de:49:05:69
+-----BEGIN CERTIFICATE-----
+MIIDTjCCAjagAwIBAgIRALhhHaa04/+R3YLXnxhiW7wwDQYJKoZIhvcNAQELBQAw
+ETEPMA0GA1UEAwwGdWJ1bnR1MB4XDTI1MDkwNDA0MjY0OFoXDTI3MTIwODA0MjY0
+OFowFDESMBAGA1UEAwwJbmV3Y2xpZW50MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
+MIIBCgKCAQEA5ZGS1/CTlPbnRN3z1RY7Go8f0XzutS+rbsreybQEEaRxccwjSXui
+0ixgT+8w0wan7lof5oizbx2qvRJAPpGVxBt6gyonP7ZfzmX0mRkVGTkI5o+J7Z1s
+GQPUTWGgpmZYF9uddviW+lAbsKHYrp300l9nlDqqACiLJObdU+FQclTlthZsYd4H
+dCpXDK2s3UTEyNhi0TlbJY4920eiqvaqfjQ7DzAAZ9+Qc154Uwfk9nUcduuNFsUe
+u7zx1YHUXhy2MwWFelUdq6xecw+Bn9pabmT0Tl0XzwFuLTLF9AbJZJrdcWuWFVa0
+Z6RAn71BZ/EqYWGImf/KaY+DHenPujv2kQIDAQABo4GdMIGaMAkGA1UdEwQCMAAw
+HQYDVR0OBBYEFClggR6RqeBUXLegbr4VOK0RvslGMEwGA1UdIwRFMEOAFImIlEEa
+qc7x4aVe4SXbiGhiQiefoRWkEzARMQ8wDQYDVQQDDAZ1YnVudHWCFHMxPY/aCUh7
+87Ht6xyJX3MmTTZJMBMGA1UdJQQMMAoGCCsGAQUFBwMCMAsGA1UdDwQEAwIHgDAN
+BgkqhkiG9w0BAQsFAAOCAQEAwDvPA42gPfhlypqJFCcPvGlrvmkcg2ocywFMy2lZ
+ckPS7MHAQwCieA65dXb91kmyFxMuIQOAWhDVA5afyPyTZCd8O23lYzA6eSrj8bC3
+HDB6uWdEMb+m6HfCZahT6aU/HMXtgpxcCe4wc+vzy+nwKaav0ZHCU+pbaux2ArLq
+A9Yvx2g2pVoWigdl8y+WlOXWtPwGfu2eQApkb6ZQqnY/l1KqNbKe18K4SYtJvBmL
+57WB2lANP3V5+mJmZ4miLiCo2+ZtKqvXoHEbsjFIztOYBhKK/FLTgtTr38ahE9e+
+30wsJVS54eIAtFD3kaokKHFkhOF3lmXkOzX3OkCL3kkFaQ==
+-----END CERTIFICATE-----
